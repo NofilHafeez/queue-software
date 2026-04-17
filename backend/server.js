@@ -9,7 +9,7 @@ app.use(cors());
 app.get('/api/calculate', (req, res) => {
     const { model, lambda, mu, variance } = req.query;
 
-    const enginePath = path.join(__dirname, '../core-engine','engine.exe');
+    const enginePath = path.join(__dirname, './core-engine','engine.exe');
     console.log(enginePath)
     
     // Command builder: Model, L, M, aur agar MG1 hai to Variance
