@@ -39,11 +39,12 @@ function validate(fields, model, inputMode) {
   return errs;
 }
 
+const API = import.meta.env.VITE_API_URL;
 
 async function calculateModels(model, lambda, mu, variance) {
   try {
     const res = await fetch(
-      `http://localhost:5000/api/calculate?model=${model}&lambda=${lambda}&mu=${mu}&variance=${variance || 0}`
+      `${API}/api/calculate?model=${model}&lambda=${lambda}&mu=${mu}&variance=${variance || 0}`
     );
 
     const data = await res.json();
