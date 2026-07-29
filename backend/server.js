@@ -9,7 +9,7 @@ app.use(cors({
   origin: process.env.FRONTEND_URL,
 }));
 
-const ENGINE_PATH = path.join(__dirname, './core-engine','engine.exe');
+const ENGINE_PATH = path.join(__dirname, './core-engine','engine');
 
 // Which CLI args each model needs, in the exact order main.cpp expects them.
 // Each entry is a list of query-param names to pull from req.query, in order.
