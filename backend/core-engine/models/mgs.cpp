@@ -2,8 +2,8 @@
 #include <cmath>
 using namespace std;
 
-void calculateMG2(double lambda, double mu, double variance) {
-    int c = 2; // number of servers
+void calculateMGS(double lambda, double mu, double variance, int servers) {
+    int c = servers; // number of servers
 
     double rho = lambda / (c * mu);
 
