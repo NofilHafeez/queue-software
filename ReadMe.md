@@ -8,7 +8,25 @@ Queue Software provides a web-based interface for calculating performance metric
 
 The backend acts as an orchestration layer. It validates and forwards calculation requests to the compiled C++ core engine, which performs the queueing calculations and returns the computed metrics to the backend. The backend then returns the result to the frontend for presentation.
 
-The project follows a three-layer architecture!
+The project follows a three-layer architecture:
+
+```text
+User
+  |
+  v
+React Frontend
+  |
+  | POST /api/calculate
+  v
+Node.js + Express.js Backend
+  |
+  | invokes
+  v
+C++ Core Engine
+  |
+  v
+Calculated Queueing Metrics
+```
 
 ## System Design
 
